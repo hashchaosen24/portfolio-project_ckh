@@ -21,7 +21,6 @@ type Project = {
 const props = defineProps<{
     projects: Project[];
 }>();
-
 </script>
 
 <template>
@@ -90,7 +89,7 @@ const props = defineProps<{
             </div>
 
             <p v-else>No projects have been added yet.</p>
-    </section>
+        </section>
     </main>
 </template>
 

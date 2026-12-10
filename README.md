@@ -48,20 +48,20 @@ The app uses SQLite. The database is created at `database/database.sqlite`. Migr
 2. Register a demo account using an email and password you control.
 3. In a separate PowerShell terminal opened at the project folder, run:
 
-   ```powershell
-   php artisan tinker
-   ```
+    ```powershell
+    php artisan tinker
+    ```
 
 4. At Tinker’s `>` prompt, enter the following lines, replacing the example email with the address you registered:
 
-   ```php
-   $user = \App\Models\User::where('email', 'your-email@example.com')->firstOrFail();
-   $user->is_owner = true;
-   $user->email_verified_at = now();
-   $user->save();
-   ```
+    ```php
+    $user = \App\Models\User::where('email', 'your-email@example.com')->firstOrFail();
+    $user->is_owner = true;
+    $user->email_verified_at = now();
+    $user->save();
+    ```
 
-   This marks the local demo account as the portfolio owner and verified. Use this shortcut only for the local demo.
+    This marks the local demo account as the portfolio owner and verified. Use this shortcut only for the local demo.
 
 5. Enter `exit` to close Tinker, then sign in at [http://localhost:8000/login](http://localhost:8000/login).
 6. Open [http://localhost:8000/projects](http://localhost:8000/projects) to manage projects.

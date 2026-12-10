@@ -95,11 +95,7 @@ function deleteProject(project: Project) {
 
                 <FormKit type="text" name="category" label="Category" />
 
-                <FormKit
-                    type="url"
-                    name="project_url"
-                    label="Project URL"
-                />
+                <FormKit type="url" name="project_url" label="Project URL" />
             </FormKit>
         </section>
 

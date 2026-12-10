@@ -25,7 +25,7 @@ void createInertiaApp({
     },
     withApp: (app) => {
         app.use(plugin, defaultConfig());
-        
+
         app.directive('focus', {
             mounted: (el: HTMLElement, shouldFocus) => {
                 if (shouldFocus.value !== false) {
