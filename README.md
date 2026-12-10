@@ -86,3 +86,14 @@ Do not put your password, `.env` file, or real credentials in this README or in 
 - Confirmed an authenticated non-owner receives a 403 response on `/projects`.
 - Checked required-field validation on the Add Project form.
 - Checked the public portfolio at a mobile viewport; the profile, skills, and project cards fit without sideways scrolling.
+
+## Bonus: Contact and Inbox
+
+Visitors can submit their name, email address, and message through the Contact form on the public portfolio. The portfolio owner can view submitted messages in the private Contact Inbox and mark them as read.
+
+### Contact and inbox checks
+
+- Submitted a test message through the public Contact form.
+- Confirmed the message appeared in the owner’s Contact Inbox.
+- Marked the message as read.
+- Confirmed the inbox routes require authentication and owner access.
