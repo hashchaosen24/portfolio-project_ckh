@@ -31,6 +31,11 @@ const mainNavItems = computed<NavItem[]>(() => [
         href: dashboardUrl.value,
         icon: LayoutGrid,
     },
+    {
+        title: 'Manage Projects',
+        href: '/projects',
+        icon: FolderGit2,
+    },
 ]);
 
 const footerNavItems: NavItem[] = [

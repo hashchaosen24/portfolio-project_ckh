@@ -1,3 +1,4 @@
+import { defaultConfig, plugin } from '@formkit/vue';
 import { createInertiaApp } from '@inertiajs/vue3';
 import { initializeTheme } from '@/composables/useAppearance';
 import AppLayout from '@/layouts/AppLayout.vue';
@@ -23,6 +24,8 @@ void createInertiaApp({
         }
     },
     withApp: (app) => {
+        app.use(plugin, defaultConfig());
+        
         app.directive('focus', {
             mounted: (el: HTMLElement, shouldFocus) => {
                 if (shouldFocus.value !== false) {
