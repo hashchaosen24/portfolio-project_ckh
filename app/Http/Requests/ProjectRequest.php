@@ -14,6 +14,9 @@ class ProjectRequest extends FormRequest
         return (bool) $this->user()?->is_owner;
     }
 
+    /**
+     * @return array<string, list<string>>
+     */
     public function rules(): array
     {
         return [
