@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { Head } from '@inertiajs/vue3';
+import { Head, router } from '@inertiajs/vue3';
+import { ref } from 'vue';
 
 const skills = [
     'HTML5',
@@ -9,6 +10,8 @@ const skills = [
     'Responsive Design',
     'Web Accessibility',
 ];
+
+const contactFormKey = ref(0);
 
 type Project = {
     id: number;
@@ -21,6 +24,14 @@ type Project = {
 const props = defineProps<{
     projects: Project[];
 }>();
+
+function submitContact(values: Record<string, string>) {
+    router.post('/contact', values, {
+        onSuccess: () => {
+            contactFormKey.value += 1;
+        },
+    });
+}
 </script>
 
 <template>
@@ -32,6 +43,7 @@ const props = defineProps<{
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </nav>
 
         <section id="home" class="hero">
@@ -66,6 +78,7 @@ const props = defineProps<{
 
         <section id="projects" class="section">
             <h2>Projects</h2>
+
             <div v-if="props.projects.length" class="project-grid">
                 <article
                     v-for="project in props.projects"
@@ -75,8 +88,10 @@ const props = defineProps<{
                     <p v-if="project.category" class="project-category">
                         {{ project.category }}
                     </p>
+
                     <h3>{{ project.title }}</h3>
                     <p>{{ project.description }}</p>
+
                     <a
                         v-if="project.project_url"
                         :href="project.project_url"
@@ -89,6 +104,39 @@ const props = defineProps<{
             </div>
 
             <p v-else>No projects have been added yet.</p>
+        </section>
+
+        <section id="contact" class="section contact-form">
+            <h2>Contact Me</h2>
+            <p>Send me a message using the form below.</p>
+
+            <FormKit
+                :key="contactFormKey"
+                type="form"
+                submit-label="Send message"
+                @submit="submitContact"
+            >
+                <FormKit
+                    type="text"
+                    name="name"
+                    label="Your name"
+                    validation="required|length:1,255"
+                />
+
+                <FormKit
+                    type="email"
+                    name="email"
+                    label="Your email"
+                    validation="required|email|length:1,255"
+                />
+
+                <FormKit
+                    type="textarea"
+                    name="message"
+                    label="Message"
+                    validation="required|length:1,5000"
+                />
+            </FormKit>
         </section>
     </main>
 </template>
@@ -200,6 +248,21 @@ h2 {
 .project-category {
     color: #765151;
     font-weight: 700;
+}
+
+.contact-form :deep(input),
+.contact-form :deep(textarea) {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    color: #1e1b1b;
+    background: white;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+}
+
+.contact-form :deep(.formkit-outer) {
+    margin-bottom: 16px;
 }
 
 @media (max-width: 600px) {
