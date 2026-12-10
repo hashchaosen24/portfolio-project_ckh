@@ -1,204 +1,249 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Portfolio</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <!-- Activity 6: Navigation menu sticky at the top -->
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-    <!-- Activity 6: Navigation menu sticky at the top -->
-    <nav class="navbar">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <!-- Activity 1: Introduce Yourself -->
+        <!-- added id="home" so the Home link has a target -->
+        <section id="home" class="intro-section container">
+            <img
+                class="profile-img"
+                src="images/image-1.jpg"
+                alt="Profile Picture"
+            />
+            <div class="intro-text">
+                <h1>Hi, I'm Damian III M. Cabilogan</h1>
+                <h2>Aspiring Web Developer</h2>
+                <p>I enjoy creating simple, useful, and accessible websites.</p>
 
-    <!-- Activity 1: Introduce Yourself -->
-    <!-- added id="home" so the Home link has a target -->
-    <section id="home" class="container intro-section">
-        <img class="profile-img" src="images/image-1.jpg" alt="Profile Picture">
-        <div class="intro-text">
-            <h1>Hi, I'm Damian III M. Cabilogan</h1>
-            <h2>Aspiring Web Developer</h2>
-            <p>I enjoy creating simple, useful, and accessible websites.</p>
-
-            <a href="#about" class="btn">Learn More About Me</a>
-        </div>
-    </section>
-
-    <!-- Activity 2: Tell Your Story -->
-    <section id="about" class="container">
-        <div class="about-grid">
-            <div class="about-item">
-                <h2>About Me</h2>
-                <p>I am a passionate web developer focused on building interactive and responsive websites.
-                    I am currently improving my skills in HTML, CSS, and modern web design.</p>
+                <a href="#about" class="btn">Learn More About Me</a>
             </div>
+        </section>
 
-            <div class="about-item">
-                <h3>Academic Background</h3>
-                <p>Currently studying Bachelor of Science in Information Systems
-                    and advancing my frontend web development skills.</p>
-            </div>
-
-            <div class="about-item">
-                <h3>Hobbies and Interests</h3>
-                <ul>
-                    <li>Coding and problem-solving</li>
-                    <li>Exploring new technologies</li>
-                    <li>Designing user interfaces</li>
-                    <li>Researching about the mysteries
-                        of the dark web</li>
-                </ul>
-            </div>
-
-            <div class="about-item">
-                <h3>Goals</h3>
-                <p>My goal is to become a good or high level, knowledge, or competence full-stack developer
-                    and build dynamic, applications that provide value to users.</p>
-            </div>
-        </div>
-    </section>
-    <!-- FIXED: removed the extra </section> that was here (the About section was already closed above) -->
-
-    <!-- Activity 3: Show Your Skills -->
-    <section id="skills" class="container skills-section">
-        <h2>Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-card">HTML5</div>
-            <div class="skill-card">CSS3</div>
-            <div class="skill-card">JavaScript</div>
-            <div class="skill-card">Git &amp; GitHub</div> <!-- FIXED: & changed to &amp; (valid HTML) -->
-            <div class="skill-card">Responsive Design</div>
-            <div class="skill-card">Web Accessibility</div>
-        </div>
-    </section>
-    <!-- FIXED: removed the extra </div> that was here (no opening tag) -->
-
-    <!-- Activity 4: Show Your Projects Section -->
-    <!-- Each card has the same structure by copy one <article> and change the text -->
-    
-    <section id="projects" class="container">
-        <h2>Projects</h2>
-        <div class="projects-grid">
- 
-            <article class="project-card">
-                <img src="images/proj-1.jpg" alt="Screenshot of Project One">
-                <div class="project-body">
-                    <h3>Portfolio Project</h3>
-                    <p>This is my Portfolio of our activity in IT 110</p>
-                    <ul class="tech-list">
-                        <li>HTML</li>
-                        <li>CSS</li>
-                    </ul>
-                    <a href="https://github.com/hashchaosen24/portfolio-project_ckh" class="btn">View Project</a>
+        <!-- Activity 2: Tell Your Story -->
+        <section id="about" class="container">
+            <div class="about-grid">
+                <div class="about-item">
+                    <h2>About Me</h2>
+                    <p>
+                        I am a passionate web developer focused on building
+                        interactive and responsive websites. I am currently
+                        improving my skills in HTML, CSS, and modern web design.
+                    </p>
                 </div>
-            </article>
- 
-            <article class="project-card">
-                <img src="images/proj-2.jpg" alt="Screenshot of Project Two">
-                <div class="project-body">
-                    <h3>BAMMS</h3>
-                    <p>The Barangay Attendance and Meeting Management System (BAMMS) is a modern, web-based administrative application designed to digitize local government unit (LGU) operations. It transitions traditional paper logbooks and manual leave tracking into a secure, centralized digital repository</p>
-                    <ul class="tech-list">
-                        <li>TypeScript</li>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                    </ul>
-                    <a href="https://github.com/cyberxdamian-commits/bamms" class="btn">View Project</a>
-                </div>
-            </article>
- 
-            <article class="project-card">
-                <img src="images/proj-3.jpg" alt="Screenshot of Project Three">
-                <div class="project-body">
-                    <h3>Portfolio Project</h3>
-                    <p>This is my Portfolio of our activity in IT 110</p>
-                    <ul class="tech-list">
-                        <li>HTML</li>
-                        <li>CSS</li>
-                    </ul>
-                    <a href="https://github.com/hashchaosen24/portfolio-project_ckh" class="btn">View Project</a>
-                </div>
-            </article>
- 
-        </div>
-    </section>
 
-    <!-- Activity 5: Education and Experience (HTML table) -->
-    <section id="experience" class="container">
-        <h2>Education and Experience</h2>
-        <div class="table-wrap">
-            <table class="info-table">
-                <thead>
-                    <tr>
-                        <th>Year</th>
-                        <th>Title</th>
-                        <th>School / Organization</th>
-                        <th>Details</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Present</td>
-                        <td>BS in Information Systems</td>
-                        <td>Caraga State University - Main Campus</td>
-                        <td>Currently studying</td>
-                    </tr>
-                    <tr>
-                        <td>2026</td>
-                        <td>Frontend Web Development</td>
-                        <td>FreeCodeCamp</td>
-                        <td>HTML and CSS portfolio assessments and workshops</td>
-                    </tr>
-                    <tr>
-                        <td>2021-2022</td>
-                        <td>Senior High School</td>
-                        <td>Butuan City School of Arts and Trades</td>
-                        <td>GAS</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </section>
+                <div class="about-item">
+                    <h3>Academic Background</h3>
+                    <p>
+                        Currently studying Bachelor of Science in Information
+                        Systems and advancing my frontend web development
+                        skills.
+                    </p>
+                </div>
+
+                <div class="about-item">
+                    <h3>Hobbies and Interests</h3>
+                    <ul>
+                        <li>Coding and problem-solving</li>
+                        <li>Exploring new technologies</li>
+                        <li>Designing user interfaces</li>
+                        <li>Researching about the mysteries of the dark web</li>
+                    </ul>
+                </div>
+
+                <div class="about-item">
+                    <h3>Goals</h3>
+                    <p>
+                        My goal is to become a good or high level, knowledge, or
+                        competence full-stack developer and build dynamic,
+                        applications that provide value to users.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- FIXED: removed the extra </section> that was here (the About section was already closed above) -->
+
+        <!-- Activity 3: Show Your Skills -->
+        <section id="skills" class="skills-section container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Git &amp; GitHub</div>
+                <!-- FIXED: & changed to &amp; (valid HTML) -->
+                <div class="skill-card">Responsive Design</div>
+                <div class="skill-card">Web Accessibility</div>
+            </div>
+        </section>
+        <!-- FIXED: removed the extra </div> that was here (no opening tag) -->
+
+        <!-- Activity 4: Show Your Projects Section -->
+        <!-- Each card has the same structure by copy one <article> and change the text -->
+
+        <section id="projects" class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img
+                        src="images/proj-1.jpg"
+                        alt="Screenshot of Project One"
+                    />
+                    <div class="project-body">
+                        <h3>Portfolio Project</h3>
+                        <p>This is my Portfolio of our activity in IT 110</p>
+                        <ul class="tech-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <a
+                            href="https://github.com/hashchaosen24/portfolio-project_ckh"
+                            class="btn"
+                            >View Project</a
+                        >
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="images/proj-2.jpg"
+                        alt="Screenshot of Project Two"
+                    />
+                    <div class="project-body">
+                        <h3>BAMMS</h3>
+                        <p>
+                            The Barangay Attendance and Meeting Management
+                            System (BAMMS) is a modern, web-based administrative
+                            application designed to digitize local government
+                            unit (LGU) operations. It transitions traditional
+                            paper logbooks and manual leave tracking into a
+                            secure, centralized digital repository
+                        </p>
+                        <ul class="tech-list">
+                            <li>TypeScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <a
+                            href="https://github.com/cyberxdamian-commits/bamms"
+                            class="btn"
+                            >View Project</a
+                        >
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img
+                        src="images/proj-3.jpg"
+                        alt="Screenshot of Project Three"
+                    />
+                    <div class="project-body">
+                        <h3>Portfolio Project</h3>
+                        <p>This is my Portfolio of our activity in IT 110</p>
+                        <ul class="tech-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <a
+                            href="https://github.com/hashchaosen24/portfolio-project_ckh"
+                            class="btn"
+                            >View Project</a
+                        >
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Activity 5: Education and Experience (HTML table) -->
+        <section id="experience" class="container">
+            <h2>Education and Experience</h2>
+            <div class="table-wrap">
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Title</th>
+                            <th>School / Organization</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Present</td>
+                            <td>BS in Information Systems</td>
+                            <td>Caraga State University - Main Campus</td>
+                            <td>Currently studying</td>
+                        </tr>
+                        <tr>
+                            <td>2026</td>
+                            <td>Frontend Web Development</td>
+                            <td>FreeCodeCamp</td>
+                            <td>
+                                HTML and CSS portfolio assessments and workshops
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2021-2022</td>
+                            <td>Senior High School</td>
+                            <td>Butuan City School of Arts and Trades</td>
+                            <td>GAS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
         <!-- Activity 7: Contact form -->
-    <section id="contact" class="container">
-        <h2>Contact Me</h2>
-        <form class="contact-form" action="#" method="post">
-            <div class="form-group">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
-            </div>
- 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
-            </div>
- 
-            <div class="form-group">
-                <label for="subject">Subject</label>
-                <input type="text" id="subject" name="subject" required>
-            </div>
- 
-            <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-            </div>
- 
-            <button type="submit" class="btn">Send</button>
-        </form>
-    </section>
+        <section id="contact" class="container">
+            <h2>Contact Me</h2>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
 
-    <!-- Activity 9: Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 Damian III M. Cabilogan. All rights reserved.</p>
-    </footer>
-</body>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+
+        <!-- Activity 9: Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Damian III M. Cabilogan. All rights reserved.</p>
+        </footer>
+    </body>
 </html>
