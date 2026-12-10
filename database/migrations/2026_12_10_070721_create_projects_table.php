@@ -11,14 +11,14 @@ return new class extends Migration
      */
     public function up(): void
     {
-    Schema::create('projects', function (Blueprint $table) {
-        $table->id();
-        $table->string('title');
-        $table->text('description');
-        $table->string('category')->nullable();
-        $table->string('project_url')->nullable();
-        $table->timestamps();
-    });
+        Schema::create('projects', function (Blueprint $table) {
+            $table->id();
+            $table->string('title');
+            $table->text('description');
+            $table->string('category')->nullable();
+            $table->string('project_url')->nullable();
+            $table->timestamps();
+        });
     }
 
     /**

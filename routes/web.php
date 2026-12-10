@@ -1,11 +1,11 @@
 <?php
 
-use App\Http\Controllers\PortfolioController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\PortfolioController;
+use App\Http\Controllers\ProjectController;
 use App\Http\Controllers\Teams\TeamInvitationController;
 use App\Http\Middleware\EnsureTeamMembership;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\ProjectController;
 
 Route::get('/', PortfolioController::class)->name('home');
 
